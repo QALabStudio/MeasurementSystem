@@ -12,7 +12,6 @@
 
   <ItemGroup>
     <Folder Include="Modules\OutsideTemperatureModule\Endpoints\" />
-    <Folder Include="Modules\OutsideTemperatureModule\Services\" />
   </ItemGroup>
 
 </Project>
