@@ -1,0 +1,17 @@
+@host = https://localhost:7287
+
+POST {{host}}/api/measurements/inside/humidity
+Content-Type: application/json
+
+{
+  "deviceId": "sensor-1",
+  "value": 45,
+  "unit": "%",
+  "timestamp": "2026-12-16T10:00:00+01:00",
+  "type": "humidity",
+  "location": "inside"
+}
+
+###
+
+GET {{host}}/api/measurements/inside/humidity
