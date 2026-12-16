@@ -16,12 +16,12 @@ public class IndoorHumidity
 
     [Required(ErrorMessage = "Value is required.")]
     [Range(0, 100, ErrorMessage = "Humidity must be between 0 and 100.")]
-    public decimal? Value { get; set; }
+    public required decimal Value { get; set; }
 
     [Required(ErrorMessage = "Unit is required.")]
     [RegularExpression("^%$", ErrorMessage = "Unit must be '%'.")]
     public string Unit { get; set; } = string.Empty;
 
     [Required(ErrorMessage = "Timestamp is required.")]
-    public string? Timestamp { get; set; }
+    public string Timestamp { get; set; } = string.Empty;
 }
