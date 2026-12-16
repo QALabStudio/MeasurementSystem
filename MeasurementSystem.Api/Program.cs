@@ -33,6 +33,8 @@ var app = builder.Build();
 app.UseHttpsRedirection();
 app.UseCors();
 app.MapOpenApi();
+app.UseDefaultFiles();
+app.UseStaticFiles();
 
 app.MapOutsideTemperatureEndpoints();
 app.MapIndoorHumidityEndpoints();   

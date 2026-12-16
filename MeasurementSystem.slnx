@@ -1,9 +1,7 @@
 <Solution>
   <Folder Name="/docs/">
+    <File Path="IndoorHumidityTests.md" />
     <File Path="OutsideTemperatureTests.md" />
-  </Folder>
-  <Folder Name="/Solution Items/">
-    <File Path="README.md" />
   </Folder>
   <Project Path="MeasurementSystem.Api/MeasurementSystem.Api.csproj" />
 </Solution>
